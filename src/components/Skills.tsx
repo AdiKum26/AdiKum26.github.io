@@ -1,4 +1,4 @@
-import { Code2, Wrench, Lightbulb, TrendingUp } from "lucide-react";
+import { BrainCircuit, Cloud, Code2, DatabaseZap } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
 
 const skillCategories = [
@@ -6,28 +6,28 @@ const skillCategories = [
     id: "languages",
     category: "Languages",
     icon: Code2,
-    skills: ["Java", "Python", "JavaScript", "TypeScript", "Swift", "SQL", "C", "HTML/CSS", "MATLAB"],
+    skills: ["Python", "Java", "TypeScript", "Swift", "SQL"],
     color: "from-blue-500 to-cyan-500"
   },
   {
-    id: "frameworks",
-    category: "Frameworks & Tools",
-    icon: Wrench,
-    skills: ["React", "React Native", "Node.js", "Express", "Firebase", "AWS (Bedrock, Lambda, Glue)", "PyTorch", "Azure OpenAI", "Expo"],
+    id: "ai",
+    category: "AI Systems",
+    icon: BrainCircuit,
+    skills: ["LLM Infrastructure", "Agentic AI", "Hybrid Retrieval", "Embeddings", "Vector Search", "RAG", "LLM Evaluation"],
     color: "from-purple-500 to-pink-500"
   },
   {
-    id: "data-ml",
-    category: "Data & ML",
-    icon: TrendingUp,
-    skills: ["Scikit-learn", "Pandas", "NumPy", "CatBoost", "Tableau", "Power BI", "SQL", "ETL Pipelines"],
+    id: "distributed",
+    category: "Distributed Systems",
+    icon: DatabaseZap,
+    skills: ["Apache Spark", "Apache Flink", "Temporal", "Flyte", "Airflow", "Workflow Orchestration"],
     color: "from-green-500 to-emerald-500"
   },
   {
-    id: "soft",
-    category: "Soft Skills",
-    icon: Lightbulb,
-    skills: ["Leadership", "Problem Solving", "Communication", "Growth Mindset", "Team Collaboration", "Public Speaking"],
+    id: "cloud",
+    category: "Cloud & Product",
+    icon: Cloud,
+    skills: ["AWS", "Azure OpenAI", "Firebase", "React", "React Native", "FastAPI", "Next.js"],
     color: "from-orange-500 to-red-500"
   }
 ];
@@ -53,7 +53,7 @@ const Skills = () => {
             Skills & Expertise
           </h2>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            A versatile toolkit for building end-to-end solutions
+            A focused toolkit for production AI systems, retrieval, and scalable backend engineering
           </p>
           <div className="w-24 h-1.5 bg-gradient-to-r from-primary via-accent to-secondary mx-auto rounded-full mt-6" />
         </div>

@@ -50,7 +50,11 @@ const About = () => {
     { id: "top1", year: "2023", event: "Top 1% student in South Africa" },
     { id: "uw", year: "2024", event: "Direct admit to UW Computer Science" },
     { id: "apps", year: "2025", event: "Building OuraNote & Finderly, changing lives" },
-    { id: "research", year: "2026", event: "AI Systems Researcher at Paul G. Allen School | Incoming SWE at LinkedIn & Amazon" }
+    {
+      id: "career",
+      year: "2026",
+      event: "LinkedIn Core AI • UW Systems Lab • Amazon Junior Developer"
+    }
   ];
 
   return (
@@ -69,6 +73,12 @@ const About = () => {
             I was born in India, raised in South Africa, and now call Seattle home. My journey has been shaped by
             <span className="text-foreground font-semibold"> Ubuntu </span>
             — the belief that "I am because we are."
+          </p>
+
+          <p>
+            Today, my engineering interests are centered on
+            <span className="text-foreground font-semibold"> AI infrastructure, distributed systems, retrieval systems, agentic AI, </span>
+            and production AI engineering: the foundations that make intelligent systems reliable at scale.
           </p>
 
           <p>
@@ -92,17 +102,17 @@ const About = () => {
           </p>
 
           <p>
-            Today, at the University of Washington, I'm building
-            <span className="text-foreground font-semibold"> OuraNote </span>
-            — an AI mental health journaling app — and Finderly, an AI DIY app for home repairs.
+            Today, at the University of Washington, I'm building production AI systems and researching reliable agents while continuing to create
+            projects like <span className="text-foreground font-semibold"> OuraNote </span>
+            and Finderly that help people in everyday life.
             I've helped donate over 3,300 books and rescue 1,200+ animals through NGO websites I built.
           </p>
 
           <p>
-            Looking ahead to 2026, I'm honored to be continuing my research in Agentic AI at the
+            In 2026, I'm honored to be continuing my research in Agentic AI at the
             <span className="text-foreground font-semibold"> Paul G. Allen School </span>
-            while preparing for my software engineering roles at
-            <span className="text-foreground font-semibold"> LinkedIn and Amazon</span>.
+            while building AI infrastructure as a Software Engineer Intern on
+            <span className="text-foreground font-semibold"> LinkedIn Core AI</span>.
             My goal remains the same: to build systems that aren't just intelligent, but meaningful.
           </p>
 

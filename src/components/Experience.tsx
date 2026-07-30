@@ -1,32 +1,36 @@
 import { Briefcase, MapPin } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
+import linkedinHqImg from "@/assets/linkedin-hq.jpg";
 
 const experiences = [
   {
+    id: "linkedin",
+    company: "LinkedIn Core AI",
+    role: "Software Engineer Intern",
+    location: "Mountain View, California",
+    period: "Summer 2026",
+    image: linkedinHqImg,
+    achievements: [
+      "Building persistent long-term memory infrastructure for LinkedIn's Cognitive Memory Agent",
+      "Developing durable AI workflows with Temporal for production internal systems",
+      "Working on hybrid retrieval with vector embeddings, cross-encoder reranking, and scalable backend services",
+      "Using Apache Spark, Apache Flink, Flyte, and Airflow DAGs across offline minibatch and real-time AI data pipelines"
+    ],
+    color: "from-[#0077b5] to-[#00a0dc]"
+  },
+  {
     id: "allen-school",
-    company: "Paul G. Allen School of CSE",
-    role: "Undergraduate Researcher – Agentic AI Systems",
+    company: "UW Systems Lab",
+    role: "Undergraduate Research Assistant",
     location: "Seattle, Washington",
     period: "Jan 2026 - Present",
     achievements: [
-      "Automating evaluation and testing of multi-agent LLM systems for personalized AI assistants",
-      "Implementing LLM-as-a-judge frameworks grounded in formal failure taxonomies (MAST)",
-      "Designing automated pipelines to analyze agent execution logs and detect failure modes at scale",
-      "Studying failures related to specification issues, inter-agent misalignment, and task verification"
+      "Researching hierarchical LLM-as-a-judge methods for evaluating AI agents",
+      "Building reliable evaluation pipelines around agent failure taxonomies and benchmark analysis",
+      "Studying retrieval systems and failure modes in agentic AI workflows",
+      "Analyzing execution logs to identify specification, coordination, and verification failures"
     ],
     color: "from-indigo-600 to-blue-600"
-  },
-  {
-    id: "linkedin",
-    company: "LinkedIn",
-    role: "Software Engineering Intern",
-    location: "Mountain View, California",
-    period: "Incoming Summer 2026",
-    achievements: [
-      "Selected for the LinkedIn First Play Program in Mountain View",
-      "Incoming intern focused on building meaningful products and scalable software solutions"
-    ],
-    color: "from-[#0077b5] to-[#00a0dc]"
   },
   {
     id: "amazon",
@@ -48,9 +52,9 @@ const experiences = [
     location: "Austin, Texas (Remote)",
     period: "Oct 2025 - Jan 2026",
     achievements: [
-      "Developing AI DIY home-repair app with 5,000+ downloads and rapidly growing user base",
-      "Building real-time conversational AI assistant (Whisper + GPT + TTS) for hands-free repair guidance",
-      "Contributing to Expo React Native codebase with context-aware AI + speech pipelines"
+      "Developed AI-powered home repair assistant used by 5,000+ users",
+      "Built React Native features with Azure OpenAI, voice AI, and context-aware speech pipelines",
+      "Supported CI/CD, production deployment, and hands-free repair guidance workflows"
     ],
     color: "from-pink-500 to-orange-500"
   },
@@ -193,14 +197,37 @@ const ExperienceCard = ({ exp, index }: { exp: Exp; index: number }) => {
             </div>
           </div>
         </div>
-        <ul className="space-y-3">
-          {exp.achievements.map((achievement) => (
-            <li key={achievement} className="flex items-start gap-3 text-muted-foreground group-hover:text-foreground transition-colors">
-              <span className="text-secondary font-bold mt-1">▸</span>
-              <span className="leading-relaxed">{achievement}</span>
-            </li>
-          ))}
-        </ul>
+        <div
+          className={
+            exp.image
+              ? "grid lg:grid-cols-[1.55fr_0.85fr] gap-8 items-start"
+              : ""
+          }
+        >
+          <ul className="space-y-3">
+            {exp.achievements.map((achievement) => (
+              <li key={achievement} className="flex items-start gap-3 text-muted-foreground group-hover:text-foreground transition-colors">
+                <span className="text-secondary font-bold mt-1">▸</span>
+                <span className="leading-relaxed">{achievement}</span>
+              </li>
+            ))}
+          </ul>
+          {exp.image && (
+            <figure className="self-start ml-auto max-w-sm -mt-20 overflow-hidden rounded-2xl border border-border bg-muted shadow-xl">
+              <img
+                src={exp.image}
+                alt="Aditya Kumar outside LinkedIn headquarters"
+                loading="lazy"
+                className="h-80 w-full object-cover object-center"
+              />
+              <figcaption className="px-4 py-3 text-sm">
+                <span className="font-medium">
+                    Mountain View, California
+                </span>
+            </figcaption>
+            </figure>
+          )}
+        </div>
       </div>
     </div>
   );

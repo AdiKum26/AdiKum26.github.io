@@ -18,7 +18,7 @@ const Navigation = () => {
       setIsScrolled(window.scrollY > 50);
 
       // Active section detection
-      const sectionIds = ["about", "projects", "experience", "skills", "achievements", "contact"];
+      const sectionIds = ["about", "focus", "projects", "experience", "skills", "achievements", "contact"];
       let current = "";
       for (const id of sectionIds) {
         const el = document.getElementById(id);
@@ -68,6 +68,7 @@ const Navigation = () => {
 
   const navLinks = [
     { label: "About", id: "about" },
+    { label: "Focus", id: "focus" },
     { label: "Projects", id: "projects" },
     { label: "Experience", id: "experience" },
     { label: "Skills", id: "skills" },
