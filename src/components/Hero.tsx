@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail, Download, ArrowDown } from "lucide-react";
 import profileImage from "@/assets/aditya-profile.jpg";
@@ -40,16 +39,16 @@ const Hero = () => {
               </h1>
               <div className="space-y-3">
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-semibold text-white drop-shadow-lg leading-tight">
-                  Agentic AI Researcher,<br />Developer & Storyteller
+                  Building AI systems that<br />reason, retrieve, and remember.
                 </h2>
                 <p className="text-lg md:text-xl text-white/95 max-w-xl leading-relaxed drop-shadow-md">
-                  Building apps that make life better — from mental health platforms to real-time AI assistants
+                  Software Engineer Intern @ LinkedIn Core AI, Undergraduate Researcher @ UW Systems Lab, and Computer Science student at the University of Washington.
                 </p>
               </div>
             </div>
 
             <p className="text-base md:text-lg text-white/70 max-w-xl leading-relaxed">
-              CS student at University of Washington, passionate about creating technology that uplifts communities and solves real problems.
+              Focused on AI infrastructure, agentic systems, hybrid retrieval, long-term memory for LLMs, and scalable backend engineering.
             </p>
 
             {/* CTA Buttons */}

@@ -10,19 +10,53 @@ import healthMlPredictionImg from "@/assets/dubstech.png";
 import seekrImg from "@/assets/aws.jpg";
 import techfestPresentationImg from "@/assets/techfest-presentation.jpg";
 import travelAgentProductImg from "@/assets/travel-agent-product.png";
+import safetyGuideImg from "@/assets/safetyguide-map.png";
 import { useInView } from "@/hooks/useInView";
 
 const projects = [
   {
+    id: "safetyguide",
+    title: "SafetyGuide.AI",
+    description: "Offline-first disaster response RAG system",
+    image: safetyGuideImg,
+    impact: "Runs locally with cited answers and confidence-gated refusals",
+    tech: ["Python", "FastAPI", "FAISS", "BM25", "Qwen2.5-7B", "Next.js"],
+    features: [
+      "Hybrid retrieval with FAISS, BM25, reciprocal rank fusion, and cross-encoder reranking",
+      "Offline Qwen2.5-7B pipeline accelerated with llama-cpp and Metal on Apple Silicon",
+      "Confidence gate refuses unsupported questions instead of hallucinating",
+      "Interactive PNW emergency resource map"
+    ],
+    github: "https://github.com/AdiKum26/safetyguide",
+    demo: "https://youtu.be/UMFcAi7lDxU",
+    gradient: "from-emerald-700 to-cyan-700"
+  },
+  {
+    id: "seekr",
+    title: "Seekr",
+    description: "Agentic AI research and career matching system",
+    image: seekrImg,
+    impact: "Top project at DubHacks 2025",
+    tech: ["AWS Bedrock", "Lambda", "DynamoDB", "React", "TypeScript", "Claude-3"],
+    features: [
+      "Matches students to research labs using semantic search",
+      "Auto-generates personalized outreach emails",
+      "Coordinates research matching through an agentic AWS Bedrock workflow",
+      "Built with serverless AWS services for fast iteration"
+    ],
+    github: "https://github.com/AdiKum26/Seekr",
+    gradient: "from-blue-500 to-cyan-500"
+  },
+  {
     id: "ouranote",
     title: "OuraNote",
-    description: "AI-powered mental health journaling platform",
+    description: "Voice journaling and emotional reflection platform",
     image: ouraNoteImg,
     impact: "100+ visits, 30 active users at MVP",
     tech: ["React", "TypeScript", "Firebase", "GPT-4", "Whisper API", "AES Encryption"],
     features: [
-      "Real-time sentiment analysis dashboards",
-      "Voice-based AI therapist with conversational memory",
+      "Whisper-powered voice journaling for low-friction reflection",
+      "GPT-based emotional summaries and sentiment analysis dashboards",
       "Cross-platform React Native mobile app",
       "End-to-end encryption for user privacy"
     ],
@@ -33,34 +67,18 @@ const projects = [
   {
     id: "finderly",
     title: "Finderly",
-    description: "AI voice assistant for DIY home repairs",
+    description: "AI-powered home repair assistant",
     image: finderlyImg,
-    impact: "5,000+ downloads, rapidly growing",
-    tech: ["React Native", "Whisper", "GPT-4", "TTS", "Expo"],
+    impact: "Used by 5,000+ users",
+    tech: ["React Native", "Azure OpenAI", "Voice AI", "CI/CD", "Expo"],
     features: [
-      "Real-time conversational AI for hands-free guidance",
-      "Context-aware speech recognition pipeline",
+      "Production React Native app for hands-free repair guidance",
+      "Azure OpenAI and voice AI pipeline for real-time assistance",
       "Step-by-step repair instructions",
-      "Voice-activated tool recommendations"
+      "CI/CD and production deployment support"
     ],
     demo: "https://finderlyfix.com/",
     gradient: "from-white to-white"
-  },
-  {
-    id: "seekr",
-    title: "Seekr",
-    description: "AI Research & Career Agent for UW students",
-    image: seekrImg,
-    impact: "Top project at DubHacks 2025",
-    tech: ["AWS Bedrock", "Lambda", "DynamoDB", "React", "TypeScript", "Claude-3"],
-    features: [
-      "Matches students to research labs using semantic search",
-      "Auto-generates personalized outreach emails",
-      "Real-time data pipelines with AWS services",
-      "Autonomous agent architecture"
-    ],
-    github: "https://github.com/AdiKum26/Seekr",
-    gradient: "from-blue-500 to-cyan-500"
   },
   {
     id: "travel-agent",
