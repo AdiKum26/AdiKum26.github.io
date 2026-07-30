@@ -31,7 +31,7 @@ const About = () => {
       id: "innovation",
       icon: Code2,
       title: "Innovation",
-      description: "Building AI solutions that solve real-world problems"
+      description: "Building reliable AI systems that solve real-world problems"
     },
     {
       id: "impact",
@@ -104,10 +104,19 @@ const About = () => {
             In the
             <span className="text-foreground font-semibold"> UW Systems Lab</span>, I research reliable LLM agents and evaluation systems,
             while projects like
+            Today, I'm a Computer Science student at the
+            <span className="text-foreground font-semibold"> University of Washington</span>, where I divide my time between
+            building production AI systems, conducting research on reliable AI agents, and creating products that solve real-world problems.
+            At
+            <span className="text-foreground font-semibold"> LinkedIn Core AI</span>, I've worked on long-term memory infrastructure,
+            retrieval systems, Temporal workflows, and distributed AI data pipelines using Apache Spark, Apache Flink, Flyte, and Airflow.
+            In the
+            <span className="text-foreground font-semibold"> UW Systems Lab</span>, I research reliable LLM agents and evaluation systems,
+            while projects like
             <span className="text-foreground font-semibold"> OuraNote </span>
             and Finderly allow me to explore how AI can improve everyday life.
           </p>
-        
+
           <p>
             Beyond internships and research, I care deeply about using technology for social good.
             Through software I've built for nonprofit organizations, I've helped support the donation of
@@ -126,8 +135,9 @@ const About = () => {
         
           <p className="text-foreground font-semibold text-xl pt-4">
             I don't just build software. I build technology with compassion, discipline, and purpose.
+            I don't just build software. I build technology with compassion, discipline, and purpose.
           </p>
-        
+
         </SectionWrapper>
 
         {/* Values Grid */}
