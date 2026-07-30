@@ -72,53 +72,62 @@ const About = () => {
           <p>
             I was born in India, raised in South Africa, and now call Seattle home. My journey has been shaped by
             <span className="text-foreground font-semibold"> Ubuntu </span>
-            — the belief that "I am because we are."
+            — the belief that "I am because we are." It reminds me that technology is most meaningful when it improves the lives of others.
           </p>
-
+        
           <p>
-            Today, my engineering interests are centered on
-            <span className="text-foreground font-semibold"> AI infrastructure, distributed systems, retrieval systems, agentic AI, </span>
-            and production AI engineering: the foundations that make intelligent systems reliable at scale.
+            In 2021, I lost my father. That moment changed the trajectory of my life. It taught me that life is fragile, but purpose is enduring.
+            I channeled my grief into coding, determined to build technology that could help people the way I once wished to be helped.
           </p>
-
+        
           <p>
-            In 2021, I lost my father. That moment taught me that life is fragile, but purpose is forever.
-            I channeled my grief into coding — determined to build technology that uplifts others the way
-            I once wished to be uplifted.
+            Growing up, I dedicated myself to cricket, competing at both provincial and club level alongside professional athletes.
+            The sport taught me discipline, teamwork, and how to perform under pressure—qualities I now bring to engineering.
+            Outside of software, strength training keeps me grounded; I believe discipline in the gym mirrors discipline in life and engineering.
           </p>
-
+        
           <p>
-            Growing up, I poured my heart into cricket, playing at both provincial and club level alongside professional athletes.
-            The sport taught me focus, teamwork, and the mental toughness to perform under pressure — qualities I now bring into
-            every project I build. My passion for fitness and strength training keeps me grounded; I believe discipline in the gym
-            mirrors discipline in life and engineering.
+            At an all-boys school in Johannesburg, I learned humility, leadership, and resilience. I graduated in the
+            <span className="text-foreground font-semibold"> top 1% of students in South Africa</span> and won the
+            <span className="text-foreground font-semibold"> Breakthrough Junior Challenge </span>
+            regional championship, earning recognition on national television.
+            Those achievements were meaningful, but they also taught me that success is most rewarding when it creates opportunities to serve others.
           </p>
-
+        
           <p>
-            At an all-boys school in Johannesburg, I learned humility and leadership, graduating in the
-            <span className="text-foreground font-semibold"> top 1% of students in South Africa</span>.
-            I won the Breakthrough Junior Challenge regional championship, earning recognition on national television.
-            But my real breakthrough was realizing that my skills could serve something greater than myself.
+            Today, I'm a Computer Science student at the
+            <span className="text-foreground font-semibold"> University of Washington</span>, where I divide my time between
+            building production AI systems, conducting research on reliable AI agents, and creating products that solve real-world problems.
+            At
+            <span className="text-foreground font-semibold"> LinkedIn Core AI</span>, I've worked on long-term memory infrastructure,
+            retrieval systems, Temporal workflows, and distributed AI data pipelines using Apache Spark, Apache Flink, Flyte, and Airflow.
+            In the
+            <span className="text-foreground font-semibold"> UW Systems Lab</span>, I research reliable LLM agents and evaluation systems,
+            while projects like
+            <span className="text-foreground font-semibold"> OuraNote </span>
+            and Finderly allow me to explore how AI can improve everyday life.
           </p>
-
+        
           <p>
-            Today, at the University of Washington, I'm building production AI systems and researching reliable agents while continuing to create
-            projects like <span className="text-foreground font-semibold"> OuraNote </span>
-            and Finderly that help people in everyday life.
-            I've helped donate over 3,300 books and rescue 1,200+ animals through NGO websites I built.
+            Beyond internships and research, I care deeply about using technology for social good.
+            Through software I've built for nonprofit organizations, I've helped support the donation of
+            <span className="text-foreground font-semibold"> 3,300+ books </span>
+            and the rescue of
+            <span className="text-foreground font-semibold"> 1,200+ animals</span>.
           </p>
-
+        
           <p>
-            In 2026, I'm honored to be continuing my research in Agentic AI at the
-            <span className="text-foreground font-semibold"> Paul G. Allen School </span>
-            while building AI infrastructure as a Software Engineer Intern on
-            <span className="text-foreground font-semibold"> LinkedIn Core AI</span>.
-            My goal remains the same: to build systems that aren't just intelligent, but meaningful.
+            I'm fascinated by the intersection of
+            <span className="text-foreground font-semibold">
+              {" "}AI infrastructure, distributed systems, retrieval systems, long-term memory for LLMs, and agentic AI
+            </span>.
+            My long-term goal is to build intelligent systems that are not only powerful, but reliable, scalable, and genuinely useful to the people who depend on them.
           </p>
-
+        
           <p className="text-foreground font-semibold text-xl pt-4">
-            I don't just code. I create with compassion, discipline, and purpose.
+            I don't just build software. I build technology with compassion, discipline, and purpose.
           </p>
+        
         </SectionWrapper>
 
         {/* Values Grid */}
