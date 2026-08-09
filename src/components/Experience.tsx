@@ -200,7 +200,7 @@ const ExperienceCard = ({ exp, index }: { exp: Exp; index: number }) => {
         <div
           className={
             exp.image
-              ? "grid lg:grid-cols-[1.55fr_0.85fr] gap-8 items-start"
+              ? "grid md:grid-cols-[1.55fr_0.85fr] gap-6 md:gap-8 items-start"
               : ""
           }
         >
@@ -213,7 +213,7 @@ const ExperienceCard = ({ exp, index }: { exp: Exp; index: number }) => {
             ))}
           </ul>
           {exp.image && (
-            <figure className="self-start ml-auto max-w-sm -mt-20 overflow-hidden rounded-2xl border border-border bg-muted shadow-xl">
+            <figure className="self-start md:ml-auto max-w-sm w-full md:w-auto mt-2 lg:-mt-20 overflow-hidden rounded-2xl border border-border bg-muted shadow-xl">
               <img
                 src={exp.image}
                 alt="Aditya Kumar outside LinkedIn headquarters"
