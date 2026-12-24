@@ -1,5 +1,6 @@
 import { Briefcase, MapPin } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
+import amazonSpheresImg from "@/assets/amazon-spheres.webp";
 import linkedinHqImg from "@/assets/linkedin-hq.jpg";
 
 const experiences = [
@@ -16,6 +17,8 @@ const experiences = [
   },
   {
     id: "amazon",
+    image: amazonSpheresImg,
+    imageAlt: "Aditya Kumar pointing to The Spheres sign at Amazon in Seattle",
     company: "Amazon Kindle",
     role: "Junior Software Development Engineer",
     location: "Seattle, Washington",
@@ -63,6 +66,7 @@ const experiences = [
       "Built an incremental embedding pipeline for 10M+ users with Airflow, Spark, Flyte and Hadoop."
     ],
     color: "from-[#0077b5] to-[#00a0dc]",
+    imageAlt: "Aditya Kumar outside LinkedIn headquarters",
     image: linkedinHqImg
   },
   {
@@ -243,18 +247,18 @@ const ExperienceCard = ({ exp, index }: { exp: Exp; index: number }) => {
             ))}
           </ul>
           {exp.image && (
-            <figure className="self-start md:ml-auto max-w-sm w-full md:w-auto mt-2 lg:-mt-20 overflow-hidden rounded-2xl border border-border bg-muted shadow-xl">
+            <figure className="self-start mx-auto md:mr-0 max-w-[15rem] w-full mt-2 lg:-mt-20 overflow-hidden rounded-2xl border border-border bg-muted shadow-xl">
               <img
                 src={exp.image}
-                alt="Aditya Kumar outside LinkedIn headquarters"
+                alt={exp.imageAlt}
                 loading="lazy"
-                className="h-80 w-full object-cover object-center"
+                className={`aspect-[3/4] w-full object-cover ${exp.id === "amazon" ? "object-[center_75%]" : "object-center"}`}
               />
               <figcaption className="px-4 py-3 text-sm">
                 <span className="font-medium">
-                    Mountain View, California
+                  {exp.location}
                 </span>
-            </figcaption>
+              </figcaption>
             </figure>
           )}
         </div>
