@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Github, ChevronDown, ChevronUp } from "lucide-react";
+import { Network, Workflow, Server, ExternalLink, Github, ChevronDown, ChevronUp } from "lucide-react";
 import ouraNoteImg from "@/assets/ouranote-logo.jpg";
 import finderlyImg from "@/assets/Finderly.png";
 import rainbowNationAnimalsImg from "@/assets/rainbow-nation.png";
@@ -15,11 +15,40 @@ import { useInView } from "@/hooks/useInView";
 
 const projects = [
   {
+    id: "sds",
+    title: "Self-Defining Systems for Distributed Applications",
+    description: "Can an LLM detect when a distributed system silently produces the wrong result?",
+    impact: "Generated about 150 specifications for Apache ZooKeeper",
+    tech: ["Apache ZooKeeper", "LLM agents"],
+    features: [
+      "Use an LLM agent to generate specifications for expected behavior.",
+      "Investigate how those specifications can reveal silent failures at UW’s SyFI Lab."
+    ],
+    demo: "https://self-defining-systems.cs.washington.edu/papers/sds.pdf",
+    related: "https://arxiv.org/abs/2610.14547",
+    icon: Network,
+    gradient: "from-indigo-950 to-blue-600"
+  },
+  {
+    id: "diagnostics",
+    title: "Diagnosing Agent Failures at Scale",
+    description: "Four specialized LLM judges classify 15 types of multi-agent failures.",
+    impact: "Micro-F1 rose from 0.557 to 0.741 on 142 held-out BFCL labels",
+    tech: ["LLM evaluation", "BFCL"],
+    features: [
+      "Organized the judges into a hierarchy to distinguish similar failure types.",
+      "Refined scoring criteria and added contrastive examples, raising reasoning-error macro-F1 from 0.60 to 0.77."
+    ],
+    demo: "https://github.com/AdiKum26/Web-Agent-Gateway-System-Research/blob/main/Diagnosing%20Agent%20Failures_%20Why%20LLMs%20Stumble%20When%20Calling%20Tools.pdf",
+    icon: Workflow,
+    gradient: "from-violet-900 to-fuchsia-600"
+  },
+  {
     id: "safetyguide",
     title: "SafetyGuide.AI",
     description: "Offline-first disaster response RAG system",
     image: safetyGuideImg,
-    impact: "Runs locally with cited answers and confidence-gated refusals",
+    impact: "0.91 MRR and 0.84 Recall@15 at about 6 seconds per answer",
     tech: ["Python", "FastAPI", "FAISS", "BM25", "Qwen2.5-7B", "Next.js"],
     features: [
       "Hybrid retrieval with FAISS, BM25, reciprocal rank fusion, and cross-encoder reranking",
@@ -30,6 +59,19 @@ const projects = [
     github: "https://github.com/AdiKum26/safetyguide",
     demo: "https://youtu.be/UMFcAi7lDxU",
     gradient: "from-emerald-700 to-cyan-700"
+  },
+  {
+    id: "http",
+    title: "Multithreaded HTTP Server & Search Engine",
+    description: "A C++ web server that searches a disk-backed inverted index.",
+    impact: "Handles concurrent HTTP requests over TCP",
+    tech: ["C++", "POSIX threads", "TCP/IP"],
+    features: [
+      "Used socket system calls and POSIX threads to serve concurrent clients.",
+      "Added HTML escaping and path validation to address cross-site scripting and directory traversal."
+    ],
+    icon: Server,
+    gradient: "from-slate-900 to-teal-600"
   },
   {
     id: "seekr",
@@ -162,10 +204,10 @@ const Projects = () => {
           className={`text-center mb-16 md:mb-20 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <h2 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
-            Featured Projects
+            Research & Projects
           </h2>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Building technology that makes a real difference in people's lives
+            Distributed systems, AI evaluation and software I’ve built
           </p>
           <div className="w-24 h-1.5 bg-gradient-to-r from-primary via-accent to-secondary mx-auto rounded-full mt-6" />
         </div>
@@ -219,14 +261,18 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
     >
       {/* Project Image/Gradient */}
       <div className={`h-56 bg-gradient-to-br ${project.gradient} relative overflow-hidden`}>
-        <img
+        {project.icon ? (
+          <div className="flex h-full items-center justify-center text-white">
+            <project.icon size={96} strokeWidth={1.25} aria-hidden="true" />
+          </div>
+        ) : <img
           src={project.image}
           alt={project.title}
           loading="lazy"
           className={`w-full h-full group-hover:scale-110 transition-transform duration-500 ${
             project.id === "finderly" ? "object-contain p-8" : "object-cover"
           }`}
-        />
+        />}
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
       </div>
 
@@ -266,10 +312,15 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
               Code
             </Button>
           )}
+          {project.related && (
+            <Button size="sm" variant="outline" asChild>
+              <a href={project.related} target="_blank" rel="noopener noreferrer">Related paper</a>
+            </Button>
+          )}
           {project.demo && (
             <Button size="sm" className="flex-1 bg-gradient-to-r from-primary to-accent hover:opacity-90" onClick={() => window.open(project.demo, '_blank')}>
               <ExternalLink className="mr-2 h-4 w-4" />
-              View
+              {project.id === "sds" ? "White paper" : project.id === "diagnostics" ? "Poster" : "View"}
             </Button>
           )}
         </div>

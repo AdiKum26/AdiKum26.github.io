@@ -4,46 +4,77 @@ import linkedinHqImg from "@/assets/linkedin-hq.jpg";
 
 const experiences = [
   {
+    id: "google",
+    company: "Google",
+    role: "Incoming Software Engineer Intern",
+    location: "Sunnyvale, California",
+    period: "Summer 2027",
+    achievements: [
+      "Joining the Auto Capacity team in Technical Infrastructure."
+    ],
+    color: "from-blue-700 to-blue-500"
+  },
+  {
+    id: "amazon",
+    company: "Amazon Kindle",
+    role: "Junior Software Development Engineer",
+    location: "Seattle, Washington",
+    period: "Aug 2026 – Present",
+    achievements: [
+      "Migrated Kindle iOS components from Objective-C to Swift using MVVM.",
+      "Contributed to 11 features, including AI Q&A that accounts for the reader’s position in a book.",
+      "Led the design of an on-device random forest model to predict what readers will annotate next."
+    ],
+    color: "from-amber-700 to-slate-800"
+  },
+  {
+    id: "syfi",
+    company: "UW SyFI Lab",
+    role: "Undergraduate Researcher",
+    location: "Seattle, Washington",
+    period: "Sep 2026 – Present",
+    achievements: [
+      "Working with Professors Ratul Mahajan and Simon Peter to detect silent failures in distributed systems using LLM-generated specifications."
+    ],
+    color: "from-indigo-700 to-purple-700"
+  },
+  {
+    id: "ta",
+    company: "UW Paul G. Allen School",
+    role: "Teaching Assistant, CSE 490 A2 (AI-Assisted Coding)",
+    location: "Seattle, Washington",
+    period: "Sep – Dec 2026",
+    achievements: [
+      "Helped teach 75 students multi-agent orchestration, agent harness development, MCP integrations and evaluations.",
+      "Designed an automated LLM judge to rank weekly projects for grading. Its selections matched staff picks 90% of the time."
+    ],
+    color: "from-indigo-700 to-purple-700"
+  },
+  {
     id: "linkedin",
     company: "LinkedIn Core AI",
     role: "Software Engineer Intern",
     location: "Mountain View, California",
-    period: "Summer 2026",
-    image: linkedinHqImg,
+    period: "May – Aug 2026",
     achievements: [
-      "Building persistent long-term memory infrastructure for LinkedIn's Cognitive Memory Agent",
-      "Developing durable AI workflows with Temporal for production internal systems",
-      "Working on hybrid retrieval with vector embeddings, cross-encoder reranking, and scalable backend services",
-      "Using Apache Spark, Apache Flink, Flyte, and Airflow DAGs across offline minibatch and real-time AI data pipelines"
+      "Built long-term memory infrastructure so LinkedIn’s Cognitive Memory Agent could retrieve personalized context across sessions.",
+      "Shipped a Temporal workflow that converts unstructured data into episodic memories.",
+      "Combined metadata filtering and embedding search to achieve 0.717 Precision@1.",
+      "Built an incremental embedding pipeline for 10M+ users with Airflow, Spark, Flyte and Hadoop."
     ],
-    color: "from-[#0077b5] to-[#00a0dc]"
+    color: "from-[#0077b5] to-[#00a0dc]",
+    image: linkedinHqImg
   },
   {
     id: "allen-school",
     company: "UW Systems Lab",
-    role: "Undergraduate Research Assistant",
+    role: "Undergraduate Researcher",
     location: "Seattle, Washington",
-    period: "Jan 2026 - Present",
+    period: "Jan – Jun 2026",
     achievements: [
-      "Researching hierarchical LLM-as-a-judge methods for evaluating AI agents",
-      "Building reliable evaluation pipelines around agent failure taxonomies and benchmark analysis",
-      "Studying retrieval systems and failure modes in agentic AI workflows",
-      "Analyzing execution logs to identify specification, coordination, and verification failures"
+      "Worked with Tapan Chugh and Professor Arvind Krishnamurthy to classify multi-agent failures using four specialized LLM judges."
     ],
-    color: "from-indigo-600 to-blue-600"
-  },
-  {
-    id: "amazon",
-    company: "Amazon",
-    role: "Junior Software Developer",
-    location: "Seattle, Washington",
-    period: "Incoming Summer 2026",
-    periodColor: "bg-[#FF9900] text-white font-bold",
-    achievements: [
-      "Part of the Junior Developer Program working on the Kindle IBEX Team",
-      "Contributing to core reader features and performance optimizations during the school year"
-    ],
-    color: "from-[#FF9900] to-[#232f3e]"
+    color: "from-indigo-700 to-purple-700"
   },
   {
     id: "finderly-eng",
@@ -52,8 +83,7 @@ const experiences = [
     location: "Austin, Texas (Remote)",
     period: "Oct 2025 - Jan 2026",
     achievements: [
-      "Developed AI-powered home repair assistant used by 5,000+ users",
-      "Built React Native features with Azure OpenAI, voice AI, and context-aware speech pipelines",
+      "Built a real-time Azure OpenAI voice pipeline for a React Native home repair app with 5,000+ active users",
       "Supported CI/CD, production deployment, and hands-free repair guidance workflows"
     ],
     color: "from-pink-500 to-orange-500"
@@ -181,7 +211,7 @@ const ExperienceCard = ({ exp, index }: { exp: Exp; index: number }) => {
         <div className="absolute -left-2 top-8 w-4 h-4 rounded-full bg-primary border-4 border-background hidden md:block" />
         <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
           <div className="flex-1">
-            <div className={`inline-block px-4 py-1 rounded-full ${exp.periodColor || `bg-gradient-to-r ${exp.color}`} mb-3`}>
+            <div className={`inline-block px-4 py-1 rounded-full ${`bg-gradient-to-r ${exp.color}`} mb-3`}>
               <span className="text-sm font-semibold text-white">{exp.period}</span>
             </div>
             <h3 className="text-2xl font-bold mb-2 group-hover:text-primary transition-colors">{exp.role}</h3>

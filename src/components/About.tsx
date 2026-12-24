@@ -53,7 +53,7 @@ const About = () => {
     {
       id: "career",
       year: "2026",
-      event: "LinkedIn Core AI • UW Systems Lab • Amazon Junior Developer"
+      event: "LinkedIn Core AI • UW Systems Lab & SyFI Lab • Amazon Kindle"
     }
   ];
 
@@ -102,7 +102,7 @@ const About = () => {
             <span className="text-foreground font-semibold"> LinkedIn Core AI</span>, I've worked on long-term memory infrastructure,
             retrieval systems, Temporal workflows, and distributed AI data pipelines using Apache Spark, Apache Flink, Flyte, and Airflow.
             In the
-            <span className="text-foreground font-semibold"> UW Systems Lab</span>, I research reliable LLM agents and evaluation systems,
+            <span className="text-foreground font-semibold"> UW SyFI Lab</span>, I study silent failures in distributed systems,
             while projects like
             Today, I'm a Computer Science student at the
             <span className="text-foreground font-semibold"> University of Washington</span>, where I divide my time between
@@ -111,7 +111,7 @@ const About = () => {
             <span className="text-foreground font-semibold"> LinkedIn Core AI</span>, I've worked on long-term memory infrastructure,
             retrieval systems, Temporal workflows, and distributed AI data pipelines using Apache Spark, Apache Flink, Flyte, and Airflow.
             In the
-            <span className="text-foreground font-semibold"> UW Systems Lab</span>, I research reliable LLM agents and evaluation systems,
+            <span className="text-foreground font-semibold"> UW SyFI Lab</span>, I study silent failures in distributed systems,
             while projects like
             <span className="text-foreground font-semibold"> OuraNote </span>
             and Finderly allow me to explore how AI can improve everyday life.

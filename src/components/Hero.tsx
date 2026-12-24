@@ -42,7 +42,7 @@ const Hero = () => {
                   Building AI systems that<br />reason, retrieve, and remember.
                 </h2>
                 <p className="text-lg md:text-xl text-white/95 max-w-xl leading-relaxed drop-shadow-md">
-                  Software Engineer Intern @ LinkedIn Core AI, Undergraduate Researcher @ UW Systems Lab, and Computer Science student at the University of Washington.
+                  UW Computer Science student, Junior Software Development Engineer at Amazon Kindle and researcher at UW SyFI Lab. Joining Google Technical Infrastructure in Summer 2027.
                 </p>
               </div>
             </div>
